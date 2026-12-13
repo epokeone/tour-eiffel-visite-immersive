@@ -1,0 +1,23 @@
+name: Vérifications
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Vérifier les mouvements des six ascenseurs
+        run: npm test
+      - name: Vérifier la syntaxe des outils
+        run: |
+          node --check serve-eiffel-demo.js
+          node --check tools/convert-color-current.mjs
+          node --check tools/validate-color-high.mjs
+      - name: Vérifier la synchronisation des modules
+        run: |
+          cmp lift-motion.js lift-motion.mjs
+          cmp follow-camera.js follow-camera.mjs

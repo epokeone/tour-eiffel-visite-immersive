@@ -1,0 +1,11 @@
+{
+  "name": "tour-eiffel-visite-immersive",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Visite web de la maquette de la tour Eiffel et animation de six ascenseurs",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node serve-eiffel-demo.js",
+    "test": "node --test tools/test-lift-motion.mjs"
+  }
+}

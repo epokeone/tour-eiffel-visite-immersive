@@ -1,0 +1,68 @@
+# Ressources générées : conserver seulement leur notice.
+/assets/**
+!/assets/README.md
+/exports/
+/output/
+/dist/
+/build/
+
+# Conceptions CAO, maillages et matériaux des exports.
+*.[fF]3[dD]
+*.[fF]3[zZ]
+*.[oO][bB][jJ]
+*.[mM][tT][lL]
+*.[gG][lL][bB]
+*.[gG][lL][tT][fF]
+*.[bB][iI][nN]
+*.[sS][tT][lL]
+*.3[mM][fF]
+*.[sS][tT][eE][pP]
+*.[sS][tT][pP]
+*.[iI][gG][eE][sS]
+*.[iI][gG][sS]
+*.[fF][bB][xX]
+*.[bB][lL][eE][nN][dD]
+*.blend1
+*.blend2
+*.[uU][sS][dD]
+*.[uU][sS][dD][aAcCzZ]
+*.[pP][lL][yY]
+*.[sS][aA][tT]
+*.[sS][mM][tT]
+
+# Archives susceptibles de contenir les modèles complets.
+*.[zZ][iI][pP]
+*.7z
+*.[rR][aA][rR]
+*.tar
+*.gz
+
+# Dépendances, caches et journaux.
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+coverage/
+.cache/
+*.log
+*.tmp
+*.bak
+
+# Configuration locale et secrets éventuels.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Essais, sauvegardes et rapports locaux.
+/sauvegarde*/
+/deploiement*/
+/test-results/
+/playwright-report/
