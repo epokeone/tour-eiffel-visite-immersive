@@ -28,7 +28,21 @@ Ouvrir ensuite [http://127.0.0.1:8000/](http://127.0.0.1:8000/). Sous Windows, `
 
 ## Installer les fichiers 3D
 
-Récupérer séparément le dossier complet de ressources correspondant à cette version et le placer à cet emplacement :
+Les fichiers GLB sont disponibles dans la [Release v1.0.0](https://github.com/epokeone/tour-eiffel-visite-immersive/releases/tag/v1.0.0).
+
+1. Télécharger les **trois archives ZIP** ci-dessous. Elles sont toutes nécessaires pour obtenir le modèle complet.
+2. Extraire leur contenu dans **le même dossier racine du projet**, celui qui contient `index.html`. Les chemins `assets/tour-complete-couleur-haute-20261213-frises/` sont déjà inclus dans les ZIP : ne pas ajouter un dossier `assets` supplémentaire ni conserver un sous-dossier portant le nom du ZIP.
+3. Vérifier la présence de `manifest.json` à l'emplacement indiqué ci-dessous, puis lancer `npm start`.
+
+| Archive à télécharger | Contenu | Taille approximative |
+| --- | --- | --- |
+| [ZIP 01 — Vue générale et ascenseurs](https://github.com/epokeone/tour-eiffel-visite-immersive/releases/download/v1.0.0/tour-eiffel-glb-01-vue-generale-et-ascenseurs.zip) | Vue générale, six cabines, manifeste et rapport de validation | 135 Mo |
+| [ZIP 02 — Détails de la partie basse](https://github.com/epokeone/tour-eiffel-visite-immersive/releases/download/v1.0.0/tour-eiffel-glb-02-details-partie-basse.zip) | Détails de la structure du bas au premier étage | 578 Mo |
+| [ZIP 03 — Détails des étages et du sommet](https://github.com/epokeone/tour-eiffel-visite-immersive/releases/download/v1.0.0/tour-eiffel-glb-03-details-etages-et-sommet.zip) | Autres zones détaillées | 519 Mo |
+
+Ce sont des ZIP indépendants, à extraire tous au même endroit. La Release fournit aussi une [notice d'installation](https://github.com/epokeone/tour-eiffel-visite-immersive/releases/download/v1.0.0/INSTALLATION.txt) et les [empreintes SHA-256](https://github.com/epokeone/tour-eiffel-visite-immersive/releases/download/v1.0.0/SHA256SUMS.txt).
+
+Après extraction, l'arborescence attendue est :
 
 ```text
 assets/
@@ -46,7 +60,7 @@ assets/
 
 Les noms exacts des blocs et leurs caractéristiques figurent dans `manifest.json`. Conserver l'ensemble du dossier : les GLB seuls ne suffisent pas. Si son nom change, adapter `assetRoot` dans `tower-model.js`.
 
-Les ressources web occupent environ **3,9 Go**. L'export OBJ haute qualité d'origine représente environ **18 Go**. Ils ne sont pas inclus dans ce dépôt ; aucun téléchargement automatique n'est configuré. Un hébergement de fichiers séparé ou une distribution privée peut servir à les transmettre.
+Le téléchargement des trois ZIP représente environ **1,23 Go** et les ressources extraites occupent environ **3,9 Go**. Leur installation est manuelle ; les maillages restent exclus de l'historique Git. L'export OBJ haute qualité d'origine, d'environ **18 Go**, n'est pas nécessaire pour utiliser le site et n'est pas fourni dans ces archives.
 
 ## Organisation
 
